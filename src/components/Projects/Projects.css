@@ -1,0 +1,69 @@
+.projects-section {
+  padding: 100px 0;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); /* Adjusted minmax value for smaller cards */
+  gap: 20px;
+}
+
+.projects-grid a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.project-card {
+  background-color: var(--secondary);
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px -15px rgba(2, 12, 27, 0.7);
+  transition: all 0.25s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.project-image img {
+  width: 100%;
+  height: 150px; /* Make image height smaller */
+  object-fit: cover; /* Ensure image covers the area without distortion */
+  display: block;
+}
+
+.project-content {
+  padding: 15px; /* Reduce padding to shorten card height */
+}
+
+.project-title {
+  font-size: 1.5rem;
+  color: var(--text);
+  margin: 0 0 10px;
+}
+
+.project-description {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.project-tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 0 0; /* Adjust margin */
+}
+
+.project-tech-list li {
+  margin-right: 15px;
+  margin-bottom: 10px;
+  font-family: "SF Mono", "Fira Code", "Fira Mono", "Roboto Mono", monospace;
+  font-size: 0.9rem;
+}
+
+@media screen and (max-width: 768px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}

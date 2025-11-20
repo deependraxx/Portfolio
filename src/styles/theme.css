@@ -1,0 +1,109 @@
+/* src/styles/theme.css
+   Full theme tokens + data-theme bindings (light/dark)
+   Safe aliases (--bg, --text, --primary, etc.) and fallbacks
+*/
+
+/* Core palette tokens (light defaults) */
+:root {
+  /* text scale */
+  --text-50: #f4f2f1;
+  --text-100: #e9e6e2;
+  --text-200: #d3ccc5;
+  --text-300: #bcb3a9;
+  --text-400: #a6998c;
+  --text-500: #90806f;
+  --text-600: #736659;
+  --text-700: #564d43;
+  --text-800: #3a332c;
+  --text-900: #1d1a16;
+  --text-950: #0e0d0b;
+
+  /* background scale */
+  --background-50: #ffdfbe;
+  --background-100: #ebe0e0;
+  --background-200: #d6c2c2;
+  --background-300: #c2a3a3;
+  --background-400: #ad8585;
+  --background-500: #996666;
+  --background-600: #7a5252;
+  --background-700: #5c3d3d;
+  --background-800: #3d2929;
+  --background-900: #1f1414;
+  --background-950: #0f0a0a;
+
+  /* primary, secondary, accent scales (sample mid values) */
+  --primary-500: #a87557;
+  --secondary-500: #b5714a;
+  --accent-500: #b3724d;
+
+  /* semantic aliases your app expects (use these in CSS) */
+  --bg: var(--background-50);
+  --paper: var(--background-100);
+  --text: var(--text-900);
+  --muted: var(--text-500);
+  --primary: var(--primary-500);
+  --secondary: var(--secondary-500);
+  --accent: var(--accent-500);
+
+  /* smooth transitions for theme changes */
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+/* Light mode aliases (explicit) */
+html[data-theme="light"], :root[data-theme="light"] {
+  --bg: var(--background-50);
+  --paper: var(--background-100);
+  --text: var(--text-900);
+  --muted: var(--text-500);
+  --primary: var(--primary-500);
+  --secondary: var(--secondary-500);
+  --accent: var(--accent-500);
+}
+
+/* Dark mode aliases (used when JS sets data-theme="dark") */
+html[data-theme="dark"], :root[data-theme="dark"] {
+  --bg: var(--background-950);
+  --paper: var(--background-900);
+  --text: var(--text-50);
+  --muted: var(--text-500);
+  --primary: var(--primary-500);
+  --secondary: var(--secondary-500);
+  --accent: var(--accent-500);
+}
+
+/* Fallbacks for OS-level prefers-color-scheme (optional)
+   These apply when user has OS preference and JS hasn't set data-theme */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --bg: var(--background-950);
+    --paper: var(--background-900);
+    --text: var(--text-50);
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) {
+    --bg: var(--background-50);
+    --paper: var(--background-100);
+    --text: var(--text-900);
+  }
+}
+
+/* Global application usage helpers */
+html, body, #root {
+  height: 100%;
+  background-color: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* some utility classes you can reuse */
+.text-muted { color: var(--muted); }
+.btn-primary {
+  background: var(--primary);
+  color: var(--text-50);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+}

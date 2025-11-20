@@ -1,0 +1,52 @@
+.contact-section {
+  text-align: center;
+  padding: 100px 0;
+}
+
+.contact-message {
+  max-width: 600px;
+  margin: 0 auto 40px;
+  line-height: 1.6;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin: 0 auto;
+  gap: 15px;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+  padding: 12px;
+  border-radius: 5px;
+  border: 1px solid var(--text-300);
+  background-color: var(--background-100);
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.contact-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.contact-button {
+  display: inline-block;
+  padding: 15px 25px;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 1.2rem;
+  background-color: var(--background);
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.contact-button:hover {
+  background-color: var(--accent);
+  color: var(--background);
+}
