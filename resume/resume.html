@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Deependra Singh — Resume</title>
+    <style>
+      @page {
+        size: letter;
+        margin: 0.34in 0.44in;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: #ffffff;
+        color: #111113;
+        font-family: -apple-system, BlinkMacSystemFont, "Inter", "Helvetica Neue",
+          Helvetica, Arial, sans-serif;
+        font-size: 8.6pt;
+        line-height: 1.29;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a {
+        color: #111113;
+        text-decoration: none;
+        border-bottom: 0.5pt solid #b4b4bc;
+      }
+
+      code {
+        font-family: inherit;
+        font-weight: 500;
+      }
+
+      /* Header */
+      .header {
+        text-align: center;
+        padding-bottom: 6pt;
+        margin-bottom: 7.5pt;
+        border-bottom: 1pt solid #111113;
+      }
+
+      .name {
+        margin: 0;
+        font-size: 18pt;
+        font-weight: 700;
+        letter-spacing: -0.025em;
+        line-height: 1.08;
+      }
+
+      .role {
+        margin: 2pt 0 4pt;
+        font-size: 8.8pt;
+        font-weight: 500;
+        color: #4b4b54;
+        letter-spacing: 0.01em;
+      }
+
+      .contact {
+        font-size: 8.1pt;
+        color: #2f2f36;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 2pt 6pt;
+      }
+
+      .contact-line {
+        display: inline-flex;
+        align-items: center;
+        gap: 6pt;
+        white-space: nowrap;
+      }
+
+      .sep {
+        color: #a1a1aa;
+      }
+
+      /* Sections */
+      section {
+        margin-bottom: 7.2pt;
+      }
+
+      section:last-child {
+        margin-bottom: 0;
+      }
+
+      .section-title {
+        margin: 0 0 3.8pt;
+        padding-bottom: 1.8pt;
+        border-bottom: 0.75pt solid #d4d4d8;
+        font-size: 8pt;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: #111113;
+      }
+
+      /* Entries */
+      .entry {
+        margin-bottom: 5pt;
+      }
+
+      .entry:last-child {
+        margin-bottom: 0;
+      }
+
+      .entry-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 8pt;
+      }
+
+      .entry-title {
+        font-weight: 700;
+        font-size: 8.85pt;
+        color: #111113;
+      }
+
+      .entry-sub {
+        font-weight: 400;
+        color: #4b4b54;
+        font-size: 8.05pt;
+      }
+
+      .entry-date {
+        font-size: 7.9pt;
+        font-weight: 500;
+        color: #3f3f46;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      .entry-links {
+        font-size: 7.8pt;
+        color: #3f3f46;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      .entry-meta {
+        font-size: 8pt;
+        color: #4b4b54;
+        margin-top: 0.5pt;
+      }
+
+      ul.bullets {
+        margin: 1.8pt 0 0 12pt;
+        padding: 0;
+      }
+
+      ul.bullets li {
+        margin-bottom: 1.3pt;
+        font-size: 8.2pt;
+        line-height: 1.28;
+        color: #1f1f23;
+      }
+
+      ul.bullets li:last-child {
+        margin-bottom: 0;
+      }
+
+      /* Skills */
+      .skills-list {
+        display: flex;
+        flex-direction: column;
+        gap: 1.6pt;
+        font-size: 8.2pt;
+      }
+
+      .skills-list strong {
+        color: #111113;
+      }
+
+      /* Two-column footer info */
+      .two-col {
+        display: grid;
+        grid-template-columns: 1.15fr 1fr;
+        gap: 16pt;
+      }
+
+      .compact-text {
+        margin: 0;
+        font-size: 8.15pt;
+        line-height: 1.32;
+        color: #1f1f23;
+      }
+
+      .compact-list {
+        margin: 0;
+        padding-left: 12pt;
+        font-size: 8.1pt;
+        line-height: 1.3;
+        color: #1f1f23;
+      }
+
+      .compact-list li {
+        margin-bottom: 1pt;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <h1 class="name">Deependra Singh</h1>
+      <p class="role">Software Engineer · Full-Stack Web, DevOps &amp; Applied ML</p>
+      <div class="contact">
+        <span class="contact-line">
+          <span>Lucknow, Uttar Pradesh</span>
+          <span class="sep">|</span>
+          <span>+91-8601843849</span>
+          <span class="sep">|</span>
+          <a href="mailto:deependrasingh404e@gmail.com">deependrasingh404e@gmail.com</a>
+        </span>
+        <span class="contact-line">
+          <a href="https://deepxndra.vercel.app">deepxndra.vercel.app</a>
+          <span class="sep">|</span>
+          <a href="https://github.com/deependraxx">github.com/deependraxx</a>
+          <span class="sep">|</span>
+          <a href="https://linkedin.com/in/deependraxx">linkedin.com/in/deependraxx</a>
+        </span>
+      </div>
+    </header>
+
+    <section>
+      <h2 class="section-title">Summary</h2>
+      <p class="compact-text">
+        Computer Science graduate (B.Tech, 2025) focused on building production full-stack web applications,
+        automated deployment workflows, and interpretable machine learning tools. Experienced shipping
+        end-to-end products across React, Node.js, PostgreSQL, Docker, Python, and scikit-learn.
+      </p>
+    </section>
+
+    <section>
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-list">
+        <div><strong>Languages:</strong> JavaScript, Python, Java, C/C++, SQL</div>
+        <div><strong>Web &amp; Backend:</strong> React, Vite, Node.js, Express, Tailwind CSS, HTML5, CSS3, REST APIs, Prisma ORM</div>
+        <div><strong>Data &amp; ML:</strong> Scikit-learn, Pandas, NumPy, OpenCV, MediaPipe, Matplotlib, Seaborn</div>
+        <div><strong>Databases &amp; DevOps:</strong> PostgreSQL (Neon), MySQL, MongoDB, Firebase, Docker, Git, GitHub Actions, Linux, CI/CD, Render, Vercel</div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Experience</h2>
+      <div class="entry">
+        <div class="entry-row">
+          <div>
+            <span class="entry-title">AI Intern</span>
+            <span class="entry-sub">— IBM</span>
+          </div>
+          <span class="entry-date">Aug 2024 · Lucknow, IN</span>
+        </div>
+        <ul class="bullets">
+          <li>Developed and evaluated machine learning models, including a customer segmentation model (~75% baseline accuracy), applying predictive analysis to uncover behavioral insights.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-row">
+          <div>
+            <span class="entry-title">Machine Learning Intern</span>
+            <span class="entry-sub">— IBM Developer Skills Network</span>
+          </div>
+          <span class="entry-date">Aug – Sep 2023 · Lucknow, IN</span>
+        </div>
+        <ul class="bullets">
+          <li>Built, validated, and compared regression, classification, and clustering models in Python to derive structured insights from tabular datasets.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Projects</h2>
+
+      <div class="entry">
+        <div class="entry-row">
+          <div>
+            <span class="entry-title">ChargeBnB — EV Charger Sharing Marketplace</span>
+            <span class="entry-sub">| React, Node.js, PostgreSQL, Prisma, Docker</span>
+          </div>
+          <span class="entry-links">
+            <a href="https://chargebnb.onrender.com/">Live</a> ·
+            <a href="https://github.com/deependraxx/chargebnb">Code</a>
+          </span>
+        </div>
+        <ul class="bullets">
+          <li>Architected a full-stack peer-to-peer EV charger marketplace for cars and electric 2-wheelers with Vite/React, Express, Prisma ORM, and Neon PostgreSQL.</li>
+          <li>Implemented <code>scrypt</code> + <code>HttpOnly</code> session auth, atomic transaction booking flows, live GPS/Haversine filtering on keyless Leaflet maps, Resend emails, and HMAC-verified Razorpay payments.</li>
+          <li>Containerized and shipped to production with Helmet CSP, rate limiting, Zod validation, Docker, Render Blueprint, and GitHub Actions CI.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-row">
+          <div>
+            <span class="entry-title">DristiTrack — Hands-Free Eye, Head &amp; Hand Controller</span>
+            <span class="entry-sub">| Python, OpenCV, MediaPipe, PyAutoGUI</span>
+          </div>
+          <span class="entry-links">
+            <a href="https://github.com/deependraxx/DristiTracking">Code</a>
+          </span>
+        </div>
+        <ul class="bullets">
+          <li>Refactored tracking into modular, conflict-free <strong>HEAD</strong> and <strong>HAND</strong> modes with EMA smoothing, nonlinear deadzone acceleration, and zero-pause frame loops.</li>
+          <li>Replaced pixel thresholds with scale-invariant 6-point Eye Aspect Ratio (EAR) blink calibration supporting Left Click, Right Click, and safe rest cancellation.</li>
+          <li>Added two-finger proportional scrolling, hysteresis pinch clicking, a translucent live HUD, CLI flags, and 12 unit tests covering core detector logic.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-row">
+          <div>
+            <span class="entry-title">Customer Segmentation Dashboard</span>
+            <span class="entry-sub">| Python, Scikit-learn, K-Means++, JavaScript</span>
+          </div>
+          <span class="entry-links">
+            <a href="https://deependraxx.github.io/Customer-Segmentation/">Live</a> ·
+            <a href="https://github.com/deependraxx/Customer-Segmentation">Code</a>
+          </span>
+        </div>
+        <ul class="bullets">
+          <li>Built a zero-backend K-Means++ clustering dashboard with Elbow (WCSS) and Silhouette diagnostics (<em>K = 2–8</em>), 2D/3D feature toggle, CSV upload/export, and real-time segment prediction.</li>
+          <li>Eliminated data leakage in the Python notebook by isolating <code>StandardScaler</code> and target thresholding strictly inside a post-split scikit-learn <code>Pipeline</code>.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-row">
+          <div>
+            <span class="entry-title">Heart Disease Prediction Dashboard</span>
+            <span class="entry-sub">| Python, Scikit-learn, Logistic Regression, JS</span>
+          </div>
+          <span class="entry-links">
+            <a href="https://deependraxx.github.io/HeartDiseasePrediction/">Live</a> ·
+            <a href="https://github.com/deependraxx/HeartDiseasePrediction">Code</a>
+          </span>
+        </div>
+        <ul class="bullets">
+          <li>Developed an interactive L2 Logistic Regression risk estimator (<strong>ROC-AUC 0.857</strong>, hold-out test split) with live threshold tuning, ROC curve, confusion matrix, and per-patient log-odds bars.</li>
+          <li>Fixed UTF-8 BOM parsing and duplicate-row leakage (303 → 302 unique records) and added 5-fold Stratified Cross-Validation in scikit-learn.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Education</h2>
+      <div class="entry">
+        <div class="entry-row">
+          <div>
+            <span class="entry-title">Shri Ramswaroop Memorial College of Engineering and Management</span>
+            <span class="entry-sub">— Lucknow, UP</span>
+          </div>
+          <span class="entry-date">2021 – 2025</span>
+        </div>
+        <div class="entry-meta">B.Tech in Computer Science and Engineering · CGPA: 6.9 / 10</div>
+      </div>
+    </section>
+
+    <section class="two-col">
+      <div>
+        <h2 class="section-title">Certifications</h2>
+        <ul class="compact-list">
+          <li>Data Science 101 — IBM Developer Skills Network</li>
+          <li>Introduction to Generative AI — Google Cloud</li>
+          <li>Prompt Engineering — Google Cloud</li>
+          <li>Python — Guvi</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="section-title">Relevant Coursework</h2>
+        <p class="compact-text">
+          Data Structures &amp; Algorithms · Operating Systems · Object-Oriented Programming ·
+          Computer Networks · DBMS · System Design · Cloud Computing · Software Engineering
+        </p>
+      </div>
+    </section>
+  </body>
+</html>
