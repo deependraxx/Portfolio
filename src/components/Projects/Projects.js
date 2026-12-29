@@ -33,12 +33,13 @@ const SECONDARY_PROJECTS = [
   },
   {
     index: "03",
-    category: "Machine Learning",
+    category: "Machine Learning · Live",
     title: "Customer Segmentation",
-    year: "2024",
+    year: "2026",
     description:
-      "Predictive customer segmentation pipeline and visual cluster analysis developed on the Mall Customers dataset.",
-    stack: ["Python", "Scikit-learn", "Pandas"],
+      "Interactive K-Means++ segmentation dashboard with live Elbow & Silhouette diagnostics, CSV upload/export, real-time segment predictor, and a leak-free Python pipeline.",
+    stack: ["Python", "Scikit-learn", "K-Means++", "JavaScript"],
+    liveUrl: "https://deependraxx.github.io/Customer-Segmentation/",
     githubUrl: "https://github.com/deependraxx/Customer-Segmentation",
   },
   {
