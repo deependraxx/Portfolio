@@ -6,10 +6,10 @@ import "./About.css";
 const EXPERIENCE = [
   {
     period: "Mar 2026 – Present",
-    role: "Graduate Engineer Trainee (Cisco VoIP / Network)",
+    role: "Graduate Engineer Trainee",
     org: "HCLTech · Full-time · Lucknow",
     summary:
-      "L1 support and CUCM administration across enterprise Cisco Unified Communications (Jabber, Webex, TCT, IP Phones), ServiceNow/ITIL incident & change workflows, SLA reliability, and technical runbooks.",
+      "Supporting enterprise Cisco Unified Communications environments (CUCM, Jabber, Webex), ServiceNow/ITIL incident and change workflows, SLA reliability, and technical documentation.",
   },
   {
     period: "Aug 2024",
@@ -57,22 +57,19 @@ function About() {
         <div className="about-grid">
           <div className="about-narrative">
             <p>
-              I'm Deependra Singh, a <strong>CCNA-certified</strong> engineer
-              and Graduate Engineer Trainee at <strong>HCLTech</strong> based in
-              Lucknow, India. My work bridges enterprise network reliability,
-              AI full-stack web engineering, and applied machine learning.
+              I'm Deependra Singh, an AI software engineer based in Lucknow,
+              India. My work focuses on building full-stack web applications,
+              applied machine learning tools, and prompt-engineered workflows
+              that turn complex ideas into fast, reliable products.
             </p>
             <p>
-              Professionally, I support mission-critical Cisco Unified
-              Communications and VoIP infrastructure under ITIL/ServiceNow
-              workflows. Outside work, I ship end-to-end web products,
-              interactive ML dashboards, and computer vision tooling with clean
-              code, containers, and automated CI.
+              I enjoy owning the full engineering lifecycle — from crisp user
+              interfaces and resilient APIs to clean, leak-free ML pipelines,
+              Docker containers, and automated CI/CD deployments.
             </p>
             <p>
-              I focus on dependable systems, crisp interfaces, and practical
-              automation — turning complex technical requirements into reliable
-              software people can actually use.
+              I believe in simple, maintainable architecture, continuous
+              learning, and shipping software that people actually enjoy using.
             </p>
 
             <div className="edu-card">

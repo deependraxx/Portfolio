@@ -21,20 +21,20 @@ function Home() {
         <div className="container hero-inner">
           <div className="hero-status fade-up">
             <span className="status-dot" aria-hidden="true" />
-            <span>HCLTech · CCNA · Lucknow, India</span>
+            <span>Lucknow, India · AI Software Engineer</span>
           </div>
 
           <h1 className="hero-title fade-up delay-1">
             Deependra Singh
             <span className="hero-title-muted">
-              AI full-stack &amp; network engineer building reliable systems.
+              AI software engineer building web systems &amp; applied ML.
             </span>
           </h1>
 
           <p className="hero-description fade-up delay-2">
-            Graduate Engineer Trainee at HCLTech by day; shipping full-stack web
-            products, interactive ML tools, and prompt-engineered workflows
-            focused on clean architecture and reliability.
+            I design and ship full-stack web products, interactive machine
+            learning applications, and prompt-engineered workflows — focused on
+            clean architecture, speed, and reliability.
           </p>
 
           <div className="hero-cta-row fade-up delay-3">

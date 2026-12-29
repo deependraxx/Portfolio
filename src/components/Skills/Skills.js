@@ -20,22 +20,22 @@ const SKILL_GROUPS = [
     items: [
       "JavaScript & React",
       "Node.js & Express",
-      "Python & SQL",
+      "Vite & Tailwind CSS",
       "Prisma ORM",
       "REST APIs",
-      "Tailwind CSS",
+      "HTML5 & CSS3",
     ],
   },
   {
     index: "03",
-    category: "Networking & ITSM",
+    category: "Languages & Data",
     items: [
-      "CCNA (Routing & Switching)",
-      "Cisco CUCM & VoIP",
-      "Jabber & Webex",
-      "ServiceNow (ITIL)",
-      "TCP/IP, DNS, DHCP, VLANs",
-      "SLA & Incident Ops",
+      "Python",
+      "SQL",
+      "Java",
+      "C / C++",
+      "PostgreSQL",
+      "MongoDB & MySQL",
     ],
   },
   {
@@ -45,8 +45,8 @@ const SKILL_GROUPS = [
       "Docker",
       "Git & GitHub Actions",
       "Linux",
-      "PostgreSQL & MongoDB",
       "CI/CD Pipelines",
+      "Firebase",
       "Render & Vercel",
     ],
   },
@@ -61,8 +61,8 @@ export default function Skills() {
             <p className="section-eyebrow">Capabilities</p>
             <h2 className="section-title">Technical stack</h2>
             <p className="section-subtitle">
-              Tools across AI full-stack engineering, applied machine learning,
-              cloud deployment, and enterprise networking.
+              Tools I rely on to build, evaluate, and ship AI-enabled full-stack
+              software.
             </p>
           </div>
         </div>
