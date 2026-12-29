@@ -1,27 +1,67 @@
-// src/components/ResumeNew/ResumeNew.js  (replace existing file)
 import React from "react";
 import "./Skills.css";
 
-export default function Skills() {
-  const skills = {
-    Languages: ["JavaScript", "Python", "C/C++", "SQL"],
-    Frameworks: ["React", "Node.js", "Express", "Django"],
-    Tools: ["Git", "Docker", "VS Code", "Linux"],
-    Technologies: ["REST APIs", "MongoDB", "Firebase", "DevOps", "Pandas", "NumPy", "Matplotlib", "Seaborn"]
-  };
+const SKILL_GROUPS = [
+  {
+    index: "01",
+    category: "Languages",
+    items: ["JavaScript", "Python", "Java", "C / C++", "SQL"],
+  },
+  {
+    index: "02",
+    category: "Web & Backend",
+    items: ["React", "Node.js", "Express", "Django", "Prisma", "REST APIs"],
+  },
+  {
+    index: "03",
+    category: "Cloud & DevOps",
+    items: [
+      "Docker",
+      "Kubernetes",
+      "Git & GitHub Actions",
+      "Linux",
+      "CI/CD",
+      "Render / Vercel",
+    ],
+  },
+  {
+    index: "04",
+    category: "Data & Databases",
+    items: [
+      "PostgreSQL",
+      "MongoDB",
+      "MySQL",
+      "Firebase",
+      "Scikit-learn",
+      "Pandas & NumPy",
+    ],
+  },
+];
 
+export default function Skills() {
   return (
-    <section id="skills" className="skills-section">
-      <div className="skills-container">
-        <h2 className="skills-title">Skills</h2>
-        <p className="skills-subtitle">A quick overview of my technical abilities.</p>
+    <section id="skills" className="section">
+      <div className="container">
+        <div className="section-header">
+          <div>
+            <p className="section-eyebrow">Capabilities</p>
+            <h2 className="section-title">Technical stack</h2>
+            <p className="section-subtitle">
+              Tools and technologies I rely on to design, automate, and ship
+              production software.
+            </p>
+          </div>
+        </div>
 
         <div className="skills-grid">
-          {Object.entries(skills).map(([category, list]) => (
-            <div className="skill-card" key={category}>
-              <h3>{category}</h3>
-              <ul>
-                {list.map((item) => (
+          {SKILL_GROUPS.map((group) => (
+            <div className="skill-column" key={group.category}>
+              <div className="skill-header">
+                <span className="skill-index">{group.index}</span>
+                <h3 className="skill-category">{group.category}</h3>
+              </div>
+              <ul className="skill-list">
+                {group.items.map((item) => (
                   <li key={item}>{item}</li>
                 ))}
               </ul>

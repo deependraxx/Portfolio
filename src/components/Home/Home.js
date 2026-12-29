@@ -1,99 +1,100 @@
-import React, { useMemo, useEffect, useRef } from "react";
-import { useSpring, animated } from "react-spring";
-import { TypeAnimation } from "react-type-animation";
+import React from "react";
+import { FiArrowDownRight, FiArrowUpRight } from "react-icons/fi";
+import Projects from "../Projects/Projects";
+import About from "../About/About";
+import Skills from "../Skills/Skills";
+import Contact from "../Contact/Contact";
+import resumePdf from "../../Assets/resume.pdf";
 import "./Home.css";
 
-function getCssVar(name, fallback) {
-  if (typeof window === "undefined" || !window.getComputedStyle) return fallback;
-  try {
-    const v = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
-    return v || fallback;
-  } catch {
-    return fallback;
-  }
-}
-
 function Home() {
-  const secondaryColor = useMemo(() => getCssVar("--secondary", "#b5714a"), []);
-
-  // animated color - initial read
-  const initialText = getCssVar("--text", "#1d1a16");
-  const nameSpringRef = useRef();
-  const [introName, api] = useSpring(() => ({
-    from: { opacity: 0, transform: "translateY(12px)", color: initialText },
-    to: { opacity: 1, transform: "translateY(0)", color: initialText },
-    delay: 300,
-  }));
-
-  // observe theme changes and update spring color target
-  useEffect(() => {
-    const root = document.documentElement;
-    const obs = new MutationObserver(() => {
-      const newText = getCssVar("--text", "#1d1a16");
-      // update spring color target (will animate)
-      api.start({ color: newText });
-    });
-    obs.observe(root, { attributes: true, attributeFilter: ["data-theme"] });
-    return () => obs.disconnect();
-  }, [api]);
-
-  // other springs (unchanged)
-  const introHighlight = useSpring({
-    from: { opacity: 0, transform: "translateY(10px)" },
-    to: { opacity: 1, transform: "translateY(0)" },
-    delay: 150,
-  });
-
-  const introTagline = useSpring({
-    from: { opacity: 0, transform: "translateY(12px)", color: secondaryColor },
-    to: { opacity: 1, transform: "translateY(0)", color: secondaryColor },
-    delay: 450,
-  });
-
-  const introBio = useSpring({
-    from: { opacity: 0, transform: "translateY(10px)" },
-    to: { opacity: 1, transform: "translateY(0)" },
-    delay: 600,
-  });
-
-  const introButton = useSpring({
-    from: { opacity: 0, transform: "translateY(8px)" },
-    to: { opacity: 1, transform: "translateY(0)" },
-    delay: 750,
-  });
+  const scrollToSection = (id) => {
+    const el = document.getElementById(id);
+    if (el) {
+      el.scrollIntoView({ behavior: "smooth" });
+    }
+  };
 
   return (
-    <section id="home" className="home-section">
-      <div className="home-intro">
-        <animated.p className="intro-highlight" style={introHighlight}>
-          Hi, my name is
-        </animated.p>
+    <>
+      <section id="home" className="hero">
+        <div className="container hero-inner">
+          <div className="hero-status fade-up">
+            <span className="status-dot" aria-hidden="true" />
+            <span>Lucknow, India · Open to Software &amp; DevOps roles</span>
+          </div>
 
-        <animated.h1 className="intro-name" style={introName}>
-          <TypeAnimation
-            sequence={["Deependra Singh", 1200]}
-            wrapper="span"
-            speed={20}
-            repeat={Infinity}
-          />
-        </animated.h1>
+          <h1 className="hero-title fade-up delay-1">
+            Deependra Singh
+            <span className="hero-title-muted">
+              Software engineer building reliable web systems &amp;
+              infrastructure.
+            </span>
+          </h1>
 
-        <animated.h2 className="intro-tagline" style={introTagline}>
-          I build things for the web.
-        </animated.h2>
+          <p className="hero-description fade-up delay-2">
+            I design and ship full-stack applications, automation pipelines, and
+            applied ML tools — focused on clean architecture, speed, and
+            reliability.
+          </p>
 
-        <animated.p className="intro-bio" style={introBio}>
-          I'm a software engineer specializing in building (and occasionally
-          designing) exceptional digital experiences.
-        </animated.p>
+          <div className="hero-cta-row fade-up delay-3">
+            <button
+              type="button"
+              className="btn btn-primary"
+              onClick={() => scrollToSection("projects")}
+            >
+              View Selected Work <FiArrowDownRight size={16} aria-hidden="true" />
+            </button>
+            <button
+              type="button"
+              className="btn btn-secondary"
+              onClick={() => scrollToSection("contact")}
+            >
+              Get in Touch
+            </button>
+          </div>
 
-        <animated.div style={introButton}>
-          <a href="https://www.linkedin.com/in/deependraxx" target="_blank" rel="noopener noreferrer" className="intro-contact-button" role="button">
-            Get In Touch
-          </a>
-        </animated.div>
-      </div>
-    </section>
+          <div className="hero-links fade-up delay-4">
+            <a
+              href="https://github.com/deependraxx"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-link"
+            >
+              GitHub <FiArrowUpRight size={14} aria-hidden="true" />
+            </a>
+            <span className="link-sep" aria-hidden="true">
+              /
+            </span>
+            <a
+              href="https://www.linkedin.com/in/deependraxx"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-link"
+            >
+              LinkedIn <FiArrowUpRight size={14} aria-hidden="true" />
+            </a>
+            <span className="link-sep" aria-hidden="true">
+              /
+            </span>
+            <a
+              href={resumePdf}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-link"
+            >
+              Resume PDF <FiArrowUpRight size={14} aria-hidden="true" />
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <Projects />
+      <About />
+      <Skills />
+      <Contact />
+    </>
   );
 }
 

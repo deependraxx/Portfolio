@@ -1,19 +1,50 @@
-body {
-  margin: 0;
-  padding: 0;
-  background-color: var(--background);
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg);
   color: var(--text);
-  font-family: "Calibre", "San Francisco", "SF Pro Text", -apple-system, system-ui, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
 }
 
-main {
-  padding: 0px 150px;
+.app-main {
+  flex: 1 0 auto;
+  width: 100%;
+  padding-top: var(--nav-height);
 }
 
-@media screen and (max-width: 768px) {
-  main {
-    padding: 0px 20px;
+.standalone-page .section {
+  border-top: none;
+  padding-top: 72px;
+}
+
+/* Subtle entrance animation used across sections */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
   }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up {
+  animation: fadeUp 0.55s var(--ease) both;
+}
+
+.delay-1 {
+  animation-delay: 60ms;
+}
+
+.delay-2 {
+  animation-delay: 120ms;
+}
+
+.delay-3 {
+  animation-delay: 180ms;
+}
+
+.delay-4 {
+  animation-delay: 240ms;
 }
