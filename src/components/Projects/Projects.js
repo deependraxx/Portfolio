@@ -58,8 +58,9 @@ const SECONDARY_PROJECTS = [
 const ARCHIVE_PROJECTS = [
   {
     title: "HeartDiseasePrediction",
-    note: "Logistic Regression classifier trained on patient health data",
-    stack: "Python · Scikit-learn",
+    note: "Interactive L2 Logistic Regression dashboard with ROC curve & threshold tuning",
+    stack: "Python · Scikit-learn · JS",
+    liveUrl: "https://deependraxx.github.io/HeartDiseasePrediction/",
     githubUrl: "https://github.com/deependraxx/HeartDiseasePrediction",
   },
   {
