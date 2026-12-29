@@ -25,9 +25,9 @@ const SECONDARY_PROJECTS = [
     index: "02",
     category: "Computer Vision",
     title: "DristiTracking",
-    year: "2024",
+    year: "2026",
     description:
-      "Real-time eye-tracking system for hands-free mouse navigation and click simulation using webcam feeds.",
+      "Hands-free cursor controller featuring calibrated EAR blink clicks, conflict-free head and hand gesture modes, EMA smoothing, and a minimalist live HUD.",
     stack: ["Python", "OpenCV", "MediaPipe", "PyAutoGUI"],
     githubUrl: "https://github.com/deependraxx/DristiTracking",
   },
