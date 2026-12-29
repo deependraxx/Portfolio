@@ -5,11 +5,18 @@ import "./About.css";
 
 const EXPERIENCE = [
   {
+    period: "Mar 2026 – Present",
+    role: "Graduate Engineer Trainee (Cisco VoIP / Network)",
+    org: "HCLTech · Full-time · Lucknow",
+    summary:
+      "L1 support and CUCM administration across enterprise Cisco Unified Communications (Jabber, Webex, TCT, IP Phones), ServiceNow/ITIL incident & change workflows, SLA reliability, and technical runbooks.",
+  },
+  {
     period: "Aug 2024",
     role: "AI Intern",
     org: "IBM · Lucknow",
     summary:
-      "Developed and deployed machine learning models, including a customer segmentation model, applying predictive analysis to real datasets.",
+      "Developed and evaluated machine learning workflows, including a customer segmentation model (~75% baseline accuracy), applying predictive analysis to real datasets.",
   },
   {
     period: "Aug – Sep 2023",
@@ -21,9 +28,10 @@ const EXPERIENCE = [
 ];
 
 const CERTIFICATIONS = [
-  "Data Science 101 — IBM Developer Skills Network",
-  "Introduction to Generative AI — Google Cloud",
+  "Cisco Certified Network Associate (CCNA) — Cisco",
   "Prompt Engineering — Google Cloud",
+  "Introduction to Generative AI — Google Cloud",
+  "Data Science 101 — IBM Developer Skills Network",
   "Python — Guvi",
 ];
 
@@ -49,21 +57,22 @@ function About() {
         <div className="about-grid">
           <div className="about-narrative">
             <p>
-              I'm Deependra Singh, a Computer Science &amp; Engineering graduate
-              based in Lucknow, India. My work sits at the intersection of
-              full-stack web engineering, DevOps automation, and applied machine
-              learning.
+              I'm Deependra Singh, a <strong>CCNA-certified</strong> engineer
+              and Graduate Engineer Trainee at <strong>HCLTech</strong> based in
+              Lucknow, India. My work bridges enterprise network reliability,
+              AI full-stack web engineering, and applied machine learning.
             </p>
             <p>
-              I enjoy owning the full software lifecycle — from designing clean
-              interfaces and resilient APIs to building CI/CD pipelines,
-              containerizing services with Docker, and deploying production
-              databases that stay fast and predictable under load.
+              Professionally, I support mission-critical Cisco Unified
+              Communications and VoIP infrastructure under ITIL/ServiceNow
+              workflows. Outside work, I ship end-to-end web products,
+              interactive ML dashboards, and computer vision tooling with clean
+              code, containers, and automated CI.
             </p>
             <p>
-              I'm continuously deepening my experience in cloud-native
-              infrastructure, Linux systems, and container orchestration with
-              the goal of helping teams ship dependable software faster.
+              I focus on dependable systems, crisp interfaces, and practical
+              automation — turning complex technical requirements into reliable
+              software people can actually use.
             </p>
 
             <div className="edu-card">
@@ -72,8 +81,12 @@ function About() {
                 B.Tech in Computer Science &amp; Engineering
               </p>
               <p className="edu-meta">
-                Shri Ramswaroop Memorial College of Engineering and Management ·
-                2021 – 2025
+                Dr. A.P.J. Abdul Kalam Technical University (SRMCEM), Lucknow ·
+                2021 – 2025 · CGPA 7.5 / 10
+              </p>
+              <p className="edu-meta" style={{ marginTop: "8px" }}>
+                Intermediate (Class XII) · Kendriya Vidyalaya (KV) · 2020 – 2021
+                · 85%
               </p>
             </div>
           </div>
